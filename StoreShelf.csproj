@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Version>0.10.4</Version>
+    <AssemblyName>StoreShelf</AssemblyName>
+    <RootNamespace>StoreShelf</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup><EmbeddedResource Include="Seed.xml" LogicalName="StoreShelf.Seed.xml" /></ItemGroup>
+  <ItemGroup>
+    <None Update="base\Остатки.xlsx" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

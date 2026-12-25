@@ -1,0 +1,15 @@
+\\psf\Home\Desktop\ЯМЗ\bin\Release\net8.0-windows\StoreShelf.exe
+\\psf\Home\Desktop\ЯМЗ\bin\Release\net8.0-windows\StoreShelf.deps.json
+\\psf\Home\Desktop\ЯМЗ\bin\Release\net8.0-windows\StoreShelf.runtimeconfig.json
+\\psf\Home\Desktop\ЯМЗ\bin\Release\net8.0-windows\StoreShelf.dll
+\\psf\Home\Desktop\ЯМЗ\bin\Release\net8.0-windows\StoreShelf.pdb
+\\psf\Home\Desktop\ЯМЗ\obj\Release\net8.0-windows\StoreShelf.GeneratedMSBuildEditorConfig.editorconfig
+\\psf\Home\Desktop\ЯМЗ\obj\Release\net8.0-windows\StoreShelf.AssemblyInfoInputs.cache
+\\psf\Home\Desktop\ЯМЗ\obj\Release\net8.0-windows\StoreShelf.AssemblyInfo.cs
+\\psf\Home\Desktop\ЯМЗ\obj\Release\net8.0-windows\StoreShelf.csproj.CoreCompileInputs.cache
+\\psf\Home\Desktop\ЯМЗ\obj\Release\net8.0-windows\StoreShelf.dll
+\\psf\Home\Desktop\ЯМЗ\obj\Release\net8.0-windows\refint\StoreShelf.dll
+\\psf\Home\Desktop\ЯМЗ\obj\Release\net8.0-windows\StoreShelf.pdb
+\\psf\Home\Desktop\ЯМЗ\obj\Release\net8.0-windows\StoreShelf.genruntimeconfig.cache
+\\psf\Home\Desktop\ЯМЗ\obj\Release\net8.0-windows\ref\StoreShelf.dll
+\\psf\Home\Desktop\ЯМЗ\bin\Release\net8.0-windows\base\Остатки.xlsx

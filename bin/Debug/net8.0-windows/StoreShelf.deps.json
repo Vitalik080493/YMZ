@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "StoreShelf/0.10.4": {
+        "runtime": {
+          "StoreShelf.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "StoreShelf/0.10.4": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

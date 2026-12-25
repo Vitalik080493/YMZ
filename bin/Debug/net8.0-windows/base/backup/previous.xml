@@ -1,0 +1,836 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Store name="ЯМЗ">
+  <Layout>
+    <Block id="В-13" x="12" y="0" w="1" h="1" />
+    <Block id="В-19" x="13" y="0" w="1" h="1" />
+    <Block id="В-12" x="12" y="1" w="1" h="1" />
+    <Block id="В-18" x="13" y="1" w="1" h="1" />
+    <Block id="В-24" x="15" y="1" w="1" h="1" />
+    <Block id="В-29" x="16" y="1" w="1" h="1" />
+    <Block id="В-7" x="9" y="2" w="2" h="1" />
+    <Block id="В-11" x="12" y="2" w="1" h="1" />
+    <Block id="В-17" x="13" y="2" w="1" h="1" />
+    <Block id="В-23" x="15" y="2" w="1" h="1" />
+    <Block id="В-28" x="16" y="2" w="1" h="1" />
+    <Block id="В-3" x="9" y="3" w="1" h="1" />
+    <Block id="В-6" x="10" y="3" w="1" h="1" />
+    <Block id="В-10" x="12" y="3" w="1" h="1" />
+    <Block id="В-16" x="13" y="3" w="1" h="1" />
+    <Block id="В-22" x="15" y="3" w="1" h="1" />
+    <Block id="В-27" x="16" y="3" w="1" h="1" />
+    <Block id="В-32" x="18" y="3" w="1" h="1" />
+    <Block id="В-2" x="9" y="4" w="1" h="1" />
+    <Block id="В-5" x="10" y="4" w="1" h="1" />
+    <Block id="В-9" x="12" y="4" w="1" h="1" />
+    <Block id="В-15" x="13" y="4" w="1" h="1" />
+    <Block id="В-21" x="15" y="4" w="1" h="1" />
+    <Block id="В-26" x="16" y="4" w="1" h="1" />
+    <Block id="В-31" x="18" y="4" w="1" h="1" />
+    <Block id="В-1" x="9" y="5" w="1" h="1" />
+    <Block id="В-4" x="10" y="5" w="1" h="1" />
+    <Block id="В-8" x="12" y="5" w="1" h="1" />
+    <Block id="В-14" x="13" y="5" w="1" h="1" />
+    <Block id="В-20" x="15" y="5" w="1" h="1" />
+    <Block id="В-25" x="16" y="5" w="1" h="1" />
+    <Block id="В-30" x="18" y="5" w="1" h="1" />
+    <Block id="П-2" x="1" y="7" w="1" h="2" />
+    <Block id="П-3" x="2" y="7" w="1" h="1" />
+    <Block id="П-4" x="3" y="7" w="1" h="1" />
+    <Block id="П-5" x="4" y="7" w="1" h="1" />
+    <Block id="П-6" x="6" y="7" w="1" h="1" />
+    <Block id="П-7" x="7" y="7" w="1" h="1" />
+    <Block id="П-8" x="8" y="7" w="1" h="1" />
+    <Block id="П-9" x="9" y="7" w="1" h="1" />
+    <Block id="П-10" x="12" y="7" w="1" h="1" />
+    <Block id="П-11" x="13" y="7" w="1" h="1" />
+    <Block id="П-12" x="14" y="7" w="1" h="1" />
+    <Block id="П-13" x="15" y="7" w="1" h="1" />
+    <Block id="П-14" x="17" y="7" w="1" h="1" />
+    <Block id="ПЗ-3" x="2" y="8" w="1" h="1" />
+    <Block id="ПЗ-4" x="3" y="8" w="1" h="1" />
+    <Block id="ПЗ-5" x="4" y="8" w="1" h="1" />
+    <Block id="ПЗ-6" x="6" y="8" w="1" h="1" />
+    <Block id="ПЗ-7" x="7" y="8" w="1" h="1" />
+    <Block id="ПЗ-8" x="8" y="8" w="1" h="1" />
+    <Block id="ПЗ-9" x="9" y="8" w="1" h="1" />
+    <Block id="ПЗ-10" x="12" y="8" w="1" h="1" />
+    <Block id="ПЗ-11" x="13" y="8" w="1" h="1" />
+    <Block id="ПЗ-12" x="14" y="8" w="1" h="1" />
+    <Block id="ПЗ-13" x="15" y="8" w="1" h="1" />
+    <Block id="ПЗ-14" x="17" y="8" w="1" h="1" />
+    <Block id="П-1" x="1" y="9" w="1" h="1" />
+    <Block id="В-0" x="0" y="10" w="1" h="1" />
+    <Block id="ВП-1" x="1" y="10" w="1" h="1" />
+    <Block id="ВП-2" x="2" y="10" w="1" h="1" />
+    <Block id="ВП-3" x="3" y="10" w="1" h="1" />
+    <Block id="ВП-4" x="4" y="10" w="1" h="1" />
+    <Block id="ВП-5" x="6" y="10" w="1" h="1" />
+    <Block id="ВП-6" x="7" y="10" w="1" h="1" />
+    <Block id="ВП-7" x="8" y="10" w="1" h="1" />
+    <Block id="ВП-8" x="9" y="10" w="1" h="1" />
+    <Block id="ВП-9" x="11" y="10" w="1" h="1" />
+    <Block id="ВП-10" x="12" y="10" w="1" h="1" />
+    <Block id="ВП-11" x="13" y="10" w="1" h="1" />
+    <Block id="ВП-12" x="14" y="10" w="1" h="1" />
+    <Block id="ВП-13" x="15" y="10" w="1" h="1" />
+    <Block id="ВП-14" x="17" y="10" w="1" h="1" />
+    <Block id="СП-1" x="0" y="11" w="1" h="1" />
+    <Block id="СП-2" x="1" y="11" w="1" h="1" />
+    <Block id="СП-3" x="2" y="11" w="1" h="1" />
+    <Block id="СП-4" x="3" y="11" w="1" h="1" />
+    <Block id="СП-5" x="4" y="11" w="1" h="1" />
+    <Block id="СП-6" x="6" y="11" w="1" h="1" />
+    <Block id="СП-7" x="7" y="11" w="1" h="1" />
+    <Block id="СП-8" x="8" y="11" w="1" h="1" />
+    <Block id="СП-9" x="9" y="11" w="1" h="1" />
+    <Block id="СП-10" x="11" y="11" w="1" h="1" />
+    <Block id="СП-11" x="12" y="11" w="1" h="1" />
+    <Block id="СП-12" x="13" y="11" w="1" h="1" />
+    <Block id="СП-13" x="14" y="11" w="1" h="1" />
+    <Block id="СП-14" x="15" y="11" w="1" h="1" />
+    <Block id="СП-15" x="17" y="11" w="1" h="1" />
+    <Block id="СЗ-1" x="0" y="13" w="1" h="1" />
+    <Block id="СЗ-2" x="1" y="13" w="1" h="1" />
+    <Block id="СЗ-3" x="2" y="13" w="1" h="1" />
+    <Block id="СЗ-4" x="3" y="13" w="1" h="1" />
+    <Block id="СЗ-5" x="4" y="13" w="1" h="1" />
+    <Block id="СЗ-6" x="5" y="13" w="1" h="1" />
+    <Block id="СЗ-7" x="6" y="13" w="1" h="1" />
+    <Block id="СЗ-8" x="7" y="13" w="1" h="1" />
+    <Block id="СЗ-9" x="8" y="13" w="1" h="1" />
+    <Block id="СЗ-9" x="9" y="13" w="1" h="1" />
+    <Block id="СЗ-10" x="10" y="13" w="1" h="1" />
+    <Block id="СЗ-11" x="11" y="13" w="1" h="1" />
+    <Block id="СЗ-12" x="12" y="13" w="1" h="1" />
+    <Block id="СЗ-13" x="13" y="13" w="1" h="1" />
+    <Block id="СЗ-14" x="14" y="13" w="1" h="1" />
+    <Block id="СЗ-15" x="15" y="13" w="1" h="1" />
+    <Block id="СЗ-16" x="16" y="13" w="1" h="1" />
+    <Block id="СЗ-17" x="17" y="13" w="1" h="1" />
+    <Block id="В" x="6" y="3" w="2" h="3" />
+  </Layout>
+  <Shelves>
+    <Shelf id="В">
+      <Comment></Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="В-0">
+      <Comment>Мтз-1221
+д-260</Comment>
+      <Codes>
+        <Code>UT-00121378</Code>
+      </Codes>
+    </Shelf>
+    <Shelf id="В-1">
+      <Comment>мтз мост передний</Comment>
+      <Codes>
+        <Code>UT-00079410</Code>
+        <Code>UT-00031346</Code>
+        <Code>UT-00070834</Code>
+        <Code>UT-00071075</Code>
+        <Code>UT-00031032</Code>
+        <Code>UT-00079648</Code>
+      </Codes>
+    </Shelf>
+    <Shelf id="В-10">
+      <Comment></Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="В-11">
+      <Comment></Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="В-12">
+      <Comment></Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="В-13">
+      <Comment></Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="В-14">
+      <Comment></Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="В-15">
+      <Comment></Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="В-16">
+      <Comment></Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="В-17">
+      <Comment></Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="В-18">
+      <Comment></Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="В-19">
+      <Comment></Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="В-2">
+      <Comment>мтз рулевое</Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="В-20">
+      <Comment></Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="В-21">
+      <Comment></Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="В-22">
+      <Comment></Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="В-23">
+      <Comment></Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="В-24">
+      <Comment></Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="В-25">
+      <Comment></Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="В-26">
+      <Comment></Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="В-27">
+      <Comment></Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="В-28">
+      <Comment></Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="В-29">
+      <Comment></Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="В-3">
+      <Comment>КПП 1221
+
+
+Маслопроводы</Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="В-30">
+      <Comment></Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="В-31">
+      <Comment></Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="В-32">
+      <Comment></Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="В-4">
+      <Comment>К-700</Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="В-5">
+      <Comment>К-700
+
+
+КПП</Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="В-6">
+      <Comment>К-700
+
+
+КПП</Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="В-7">
+      <Comment>Фильтра</Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="В-8">
+      <Comment></Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="В-9">
+      <Comment></Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="ВП-1">
+      <Comment></Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="ВП-10">
+      <Comment>рк двс</Comment>
+      <Codes>
+        <Code name="Прокл г/б 240Р (резин)" article="240-1003213-Б">UT-00001132</Code>
+        <Code name="Прокл г/б 240Р (метал) 3мм" article="240-1003218">UT-00001133</Code>
+        <Code name="Кольцо упл г/п ЯМЗ верхн" article="236-1002024-А">UT-00001568</Code>
+        <Code name="" article="">UT-00002252</Code>
+        <Code name="Прокл ЯМЗ ФТОТ" article="201-1117118-А">UT-00006893</Code>
+        <Code name="Кольцо ЯМЗ-650.10 упл трубы теплообменника" article="650-1013642">UT-00006895</Code>
+        <Code name="" article="">UT-00007309</Code>
+        <Code name="Прокл г/б 240Р (метал) 2мм" article="240-1003217">UT-00014023</Code>
+        <Code name="Штуцер Г-53 датчика давл масла" article="53-3829420-01">UT-00014793</Code>
+        <Code name="" article="">UT-00018073</Code>
+        <Code name="Прокл ЯМЗ ТКР фланца трубки подвода масла (ПМБ 1,0 мм)" article="238Ф-1118225">UT-00019195</Code>
+        <Code name="Прокл ЯМЗ ТКР патрубка слива масла (ПМБ 1,0 мм)" article="238Ф-1118322">UT-00019197</Code>
+        <Code name="" article="">UT-00019768</Code>
+        <Code name="Прокл ЯМЗ-650 ТКР 4 шпильки" article="650.1118158/65868">UT-00020911</Code>
+        <Code name="" article="">UT-00021193</Code>
+        <Code name="Кольцо упл г/п ЯМЗ нижн фторсиликон (Строймаш)" article="236-1002023">UT-00025878</Code>
+        <Code name="" article="">UT-00031223</Code>
+        <Code name="Прокл ЯМЗ ФГОМ (колпака) 137-4,5х6,5" article="840.1012083-20">UT-00034589</Code>
+        <Code name="Прокл ЯМЗ отводящей трубы м/н" article="236-1011296">UT-00036702</Code>
+        <Code name="Прокл ЯМЗ водяной трубы" article="236-1003292">UT-00036703</Code>
+        <Code name="" article="">UT-00046810</Code>
+        <Code name="Прокл ЯМЗ фланца креплен топл трубок" article="240-1104368">UT-00053591</Code>
+        <Code name="Прокл ЯМЗ-6561,7511 водяной трубы (ПМБ 2,0 мм)" article="7511.1303268">UT-00053595</Code>
+        <Code name="Сильфон ТМЗ 8421 трубопровода" article="8421.1008088-10">UT-00054981</Code>
+        <Code name="Прокл ЯМЗ-536 крепления корпуса ТКР /Фритекс/" article="536.1118158/719-58-07">UT-00057515</Code>
+        <Code name="Прокл ЯМЗ-534 кронштейна,слива масла из ТКР в блок" article="5340.1118325">UT-00057516</Code>
+        <Code name="" article="">UT-00057520</Code>
+        <Code name="Прокл ЯМЗ-650 ТКР 6 шпилек" article="650.1118258">UT-00059361</Code>
+        <Code name="" article="">UT-00059672</Code>
+        <Code name="Прокл ЯМЗ-536,658 термостата(силикон) (Автодизель)" article="658.1306054-01">UT-00062420</Code>
+        <Code name="Фитинг ЯМЗ прямой к трубке к.49068" article="8.8976">UT-00066539</Code>
+        <Code name="Кольцо ЯМЗ-650.10 упл. трубки вод насоса" article="650.1303018">UT-00069765</Code>
+        <Code name="Фитинг ЯМЗ ФТОТ поворотный двухярусный" article="8.9175">UT-00070043</Code>
+        <Code name="Кольцо упл г/п ЯМЗ-534 125-130-36-2" article="5340.1002031-01">UT-00072238</Code>
+        <Code name="" article="">UT-00076870</Code>
+        <Code name="Прокл ЯМЗ-536 ТКР 4 отв." article="536.1118258-10">UT-00076883</Code>
+        <Code name="Прокл ЯМЗ-534,536 вод трубы средн." article="5340.1303268/719-45-01">UT-00076890</Code>
+        <Code name="Прокл ЯМЗ-534,536 вод трубы /Фритекс/. крайн." article="5340.1303324/719-45-02">UT-00076892</Code>
+        <Code name="Прокл ЯМЗ-534 ТКР (4 отв.)" article="5340.1118258">UT-00082851</Code>
+        <Code name="Прокл ЯМЗ-534 крепления корпуса ТКР" article="5340.1118158">UT-00082852</Code>
+        <Code name="Кольцо ЯМЗ-650  упл форсунки" article="650.1112230">UT-00087341</Code>
+        <Code name="Прокл ЯМЗ-534,536 крышки передней" article="5340.1002266">UT-00094316</Code>
+        <Code name="Кольцо ЯМЗ-534,536 упл стак свечи CNG 028-033-30" article="5340.1003114">UT-00094354</Code>
+        <Code name="" article="">UT-00094924</Code>
+        <Code name="" article="">UT-00094928</Code>
+        <Code name="Болт М12х1,5х 30 Ф14 штуцер трубки подвода масла к ТКР ЯМЗ-534" article="5344.1118046">UT-00101213</Code>
+        <Code name="" article="">UT-00110858</Code>
+        <Code name="" article="">UT-00110859</Code>
+        <Code name="" article="">UT-00110860</Code>
+        <Code name="Прокл ЯМЗ-534 отвод.патрубка" article="5340.1013762-10">UT-00113578</Code>
+        <Code name="" article="">UT-00117989</Code>
+        <Code name="" article="">UT-00118864</Code>
+        <Code name="" article="">UT-00119052</Code>
+        <Code name="Кольцо упл г/п ЯМЗ антикавит(шир) фторсиликон (Строймаш)" article="236-1002040-А">UT-00125635</Code>
+        <Code name="Кольцо ЯМЗ-534,536 упл компрессора (122-128-25) (силикон) (Строймаш)" article="122-128-25/5340.3509401">UT-00125802</Code>
+        <Code name="Прокл ЯМЗ-536,-658 термостата (силикон) (Строймаш)" article="658-1306054-01">UT-00125806</Code>
+        <Code name="Фитинг ЯМЗ-534,650 топл. прямой 13-M16x1.5 CAMOZZI" article="651.1111032">UT-00132575</Code>
+        <Code name="РК ЯМЗ-536 установки ТКР (прокл.) /КВАДРАТИС/ (кт-4шт.)" article="KVK-536-30-111800-103">UT-00182487</Code>
+        <Code name="" article="">UT-00183055</Code>
+        <Code name="РК ТНВД Д-240,-243 МТЗ (РТИ)" article="4УТНИ-1111010-03 (М)">UT-00077451</Code>
+      </Codes>
+    </Shelf>
+    <Shelf id="ВП-11">
+      <Comment>рк двс</Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="ВП-12">
+      <Comment>рк двс</Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="ВП-13">
+      <Comment></Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="ВП-14">
+      <Comment></Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="ВП-2">
+      <Comment></Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="ВП-3">
+      <Comment></Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="ВП-4">
+      <Comment>КПП мтз</Comment>
+      <Codes>
+        <Code>UT-00100047</Code>
+        <Code>UT-00102880</Code>
+        <Code>UT-00085616</Code>
+        <Code>UT-00121877</Code>
+        <Code>UT-00082812</Code>
+        <Code>UT-00085210</Code>
+        <Code>UT-00085623</Code>
+        <Code>UT-00097149</Code>
+        <Code>UT-00100064</Code>
+        <Code>UT-00079474</Code>
+        <Code>UT-00107494</Code>
+        <Code>UT-00070820</Code>
+        <Code>UT-00080480</Code>
+        <Code>UT-00109379</Code>
+        <Code>UT-00111130</Code>
+        <Code>UT-00109380</Code>
+        <Code>UT-00014148</Code>
+        <Code>UT-00123146</Code>
+        <Code>UT-00111825</Code>
+        <Code>UT-00099968</Code>
+        <Code>UT-00108971</Code>
+        <Code>UT-00067396</Code>
+      </Codes>
+    </Shelf>
+    <Shelf id="ВП-5">
+      <Comment>подшип</Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="ВП-6">
+      <Comment>подшип
+Компр зил, мтз
+Нш</Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="ВП-7">
+      <Comment>подшип
+Нш</Comment>
+      <Codes>
+        <Code name="Гайка МТЗ шестерни привода ТНВД (3) /ОАО ММЗ/" article="М10-6Н.12.40Х.016">UT-00172062</Code>
+        <Code name="Шайба МТЗ шест привода ТНВД /5/ /ММЗ Столбцы/" article="260-1111208">UT-00067599</Code>
+        <Code name="Прокл КАМАЗ, З-Бычок турбокомпр ТКР-6 асбест с/о (ф65)" article="5411-1203021-10">UT-00001165</Code>
+        <Code name="Прокл МТЗ, Зил-Бычок ТКР-6, С14-198-01 выпуск трубы(металлоасб)" article="245-1205614-Б">UT-00015330</Code>
+        <Code name="" article="">UT-00015331</Code>
+        <Code name="Прокл Зил-Бычок ТКР, МТЗ, КАМАЗ ТКР (металл) 0,8мм" article="245-1008016-А">UT-00097414</Code>
+        <Code name="Прокл Зил-Бычок ТКР, МТЗ, КАМАЗ ТКР (Фритекс)" article="245-1008016">UT-00011066</Code>
+        <Code name="Прокл МТЗ, Зил-Бычок ТКР-6, С14-198-01 выпуск трубы /ММЗ/" article="245-1205614-Б">UT-00136897</Code>
+        <Code name="Прокл МТЗ фланца ТКР-7 (1) /УКХ ММЗ/" article="260-1008043">UT-00071203</Code>
+        <Code name="Прокл МТЗ трубки подводящей ТКР Д-245, Д-260 (МТЗ-950,-1221,-1523, Амкодор, ГАЗ, ПАЗ, МАЗ, ЗиЛ) /ГБЦ" article="245-1118016">UT-00140059</Code>
+        <Code name="Прокл МТЗ трубки подводящей ТКР Д-245, Д-260 (МТЗ-950,-1221,-1523, Амкодор, ГАЗ, ПАЗ, МАЗ, ЗиЛ) /ММЗ" article="245-1118016">UT-00136891</Code>
+        <Code name="Прокл МТЗ,ЗИЛ,ГАЗ,ПАЗ сливной трубки ТКР (1) /ММЗ/" article="245-1118034-Б">UT-00136896</Code>
+        <Code name="" article="">UT-00034889</Code>
+        <Code name="" article="">UT-00034890</Code>
+        <Code name="Болт МТЗ,ГАЗ,ЗИЛ /Д-245,-260/ переходника ТКР короткий (М10*1,5*22) /4,8/" article="245-1008024">UT-00068757</Code>
+        <Code name="Болт МТЗ, ЗиЛ-5301, ПАЗ крепления впускной трубы ТКР (М8*1,25*20) /4/" article="265-1205028">UT-00070129</Code>
+        <Code name="" article="">UT-00091290</Code>
+        <Code name="Болт МТЗ,ГАЗ,ЗИЛ /Д-245,-260/ переходника ТКР длинный (М10*1,5*40)" article="245-1008031">UT-00068758</Code>
+        <Code name="Болт МТЗ,ГАЗ,ЗИЛ /Д-245,-260/ переходника (М12*1,75*33) /4/" article="245-1008023-А">UT-00093819</Code>
+        <Code name="Болт МТЗ-1221,-1523 фланца ТКР-7 Д-260 /6/ /ММЗ Столбцы/" article="260-1008042">UT-00102424</Code>
+        <Code name="Шпилька М 8х1,25х16х25 КАМАЗ опоры КПП,ТКР З-Бычок" article="1/35435/21(№232)">UT-00016145</Code>
+        <Code name="" article="">UT-00172252</Code>
+        <Code name="Трубка Г-3309, Д-245.7Е1,-Е2,-Е3 подводящая к ТКР 6.1, 6,5.1 БЗА" article="245-1118010-Т">UT-00093222</Code>
+        <Code name="" article="">UT-00172250</Code>
+        <Code name="" article="">UT-00093223</Code>
+        <Code name="" article="">UT-00172254</Code>
+        <Code name="" article="">UT-00027790</Code>
+        <Code name="" article="">UT-00102571</Code>
+        <Code name="" article="">UT-00105139</Code>
+        <Code name="" article="">UT-00045470</Code>
+        <Code name="" article="">UT-00172255</Code>
+        <Code name="Патрубок ЗИЛ-Бычок ТКР, МТЗ возд фильтра  (ф 90)" article="260-1109009-А">UT-00010381</Code>
+        <Code name="Патрубок ЗИЛ-Бычок ТКР (мал.силикон) /MEGAPOWER/" article="245-1109408-Б">UT-00086616</Code>
+        <Code name="Патрубок ЗИЛ-Бычок ТКР (мал)" article="245-1109408-Б">UT-00011004</Code>
+        <Code name="Втулка МТЗ переходника ТКР Д-245 /1/ /ММЗ/" article="245-1008013-Б">UT-00079687</Code>
+        <Code name="Втулка МТЗ переходника ТКР Д-245 /1/ /ОАО ММЗ/" article="245-1008013">UT-00131574</Code>
+      </Codes>
+    </Shelf>
+    <Shelf id="ВП-8">
+      <Comment>подшип
+По распредел
+Клапан распред</Comment>
+      <Codes>
+        <Code name="РК ЭО-2621В3 гидрораспределителя Р-200 &quot;САРЭКС&quot;" article="Р-200 (26.6850.000)">UT-00067631</Code>
+        <Code name="Болт МТЗ (штуцер) гидросистемы (болт маслопровода Р-80)/М24х1,5-52/ /1/ /БЗДТиА ОАО/" article="40-4607037">UT-00071110</Code>
+        <Code name="" article="">UT-00071112</Code>
+        <Code name="Рычаг МТЗ управления гидрораспределителем /3/ /МТЗ ОАО/" article="50-4607086-А">UT-00093963</Code>
+        <Code name="" article="">UT-00094020</Code>
+        <Code name="Вилка МТЗ управления гидрораспределителем /6/ /МТЗ ОАО/" article="А20-213-А">UT-00100081</Code>
+        <Code name="" article="">UT-00102279</Code>
+        <Code name="Втулка МТЗ кронштейна управления гидрорасределителем /4/" article="50-4607078-А">UT-00102283</Code>
+        <Code name="Втулка МТЗ кронштейна управления гидрорасределителем /2/" article="50-4607079-А1">UT-00102284</Code>
+        <Code name="Тяга МТЗ управления распределителем Р80 с вилками (198мм) /2/ /МТЗ ОАО/" article="80-4607260-03">UT-00102294</Code>
+        <Code name="Тяга МТЗ управления распределителем Р80 с вилками (237мм) /1/ /ОАО МТЗ/" article="80-4607260-04">UT-00102296</Code>
+        <Code name="Тяга МТЗ управления распределителем Р80 голая /2/ (102мм) /ОАО МТЗ/" article="80-4607087-01">UT-00102304</Code>
+        <Code name="Тяга МТЗ управления распределителем Р80 голая /1/ (148мм) /ОАО МТЗ/" article="80-4607087-02">UT-00102305</Code>
+        <Code name="Болт МТЗ (штуцер) маслопровода (М20х1,5х68) /2/ /ОАО БЗДТиА/" article="50-4607031">UT-00111193</Code>
+        <Code name="" article="">UT-00117018</Code>
+        <Code name="" article="">UT-00117022</Code>
+        <Code name="" article="">UT-00117024</Code>
+        <Code name="" article="">UT-00120696</Code>
+        <Code name="" article="">UT-00121893</Code>
+        <Code name="" article="">UT-00121900</Code>
+        <Code name="Тяга МТЗ управления распределителем РП70 (с вилкой 190мм) /2/ /ОАО МТЗ/" article="Р1221-4607260-Б">UT-00123807</Code>
+        <Code name="Тяга МТЗ управления распределителем РП70 (с вилкой 230мм)  /1/ /ОАО МТЗ/" article="Р1221-4607260-Б-01">UT-00123808</Code>
+        <Code name="" article="">UT-00124096</Code>
+        <Code name="Кран гидравлический 2-х ходовой ключ 32 (27х1,5)" article="S32хS32">UT-00132796</Code>
+        <Code name="Кран гидравлический 2-х ходовой ключ 24 (20х1,5)" article="S24xS24">UT-00132807</Code>
+        <Code name="" article="">UT-00181396</Code>
+        <Code name="" article="">UT-00182661</Code>
+      </Codes>
+    </Shelf>
+    <Shelf id="ВП-9">
+      <Comment>рк тепл-ка
+прокл тнвд</Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="П-1">
+      <Comment>Электрика</Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="П-10">
+      <Comment></Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="П-11">
+      <Comment></Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="П-12">
+      <Comment></Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="П-13">
+      <Comment></Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="П-14">
+      <Comment></Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="П-2">
+      <Comment>Электрика</Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="П-3">
+      <Comment>навеска
+Трубки топливные</Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="П-4">
+      <Comment>Сцепление</Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="П-5">
+      <Comment>ДВС мтз</Comment>
+      <Codes>
+        <Code>UT-00000271</Code>
+        <Code>UT-00002112</Code>
+        <Code>UT-00002690</Code>
+        <Code>UT-00005039</Code>
+        <Code>UT-00005825</Code>
+        <Code>UT-00005887</Code>
+        <Code>UT-00005890</Code>
+        <Code>UT-00009322</Code>
+        <Code>UT-00009542</Code>
+        <Code>UT-00013435</Code>
+        <Code>UT-00014044</Code>
+        <Code>UT-00017047</Code>
+        <Code>UT-00017058</Code>
+        <Code>UT-00017059</Code>
+        <Code>UT-00020502</Code>
+        <Code>UT-00024119</Code>
+        <Code>UT-00024120</Code>
+        <Code>UT-00028184</Code>
+        <Code>UT-00030027</Code>
+        <Code>UT-00032522</Code>
+        <Code>UT-00034137</Code>
+        <Code>UT-00034580</Code>
+        <Code>UT-00034599</Code>
+        <Code>UT-00034613</Code>
+        <Code>UT-00034684</Code>
+        <Code>UT-00036239</Code>
+        <Code>UT-00036766</Code>
+        <Code>UT-00041303</Code>
+        <Code>UT-00047538</Code>
+        <Code>UT-00050178</Code>
+        <Code>UT-00052446</Code>
+        <Code>UT-00052448</Code>
+        <Code>UT-00055030</Code>
+        <Code>UT-00061289</Code>
+        <Code>UT-00063910</Code>
+        <Code>UT-00064248</Code>
+        <Code>UT-00065012</Code>
+        <Code>UT-00065036</Code>
+        <Code>UT-00065949</Code>
+        <Code>UT-00067232</Code>
+        <Code>UT-00067267</Code>
+        <Code>UT-00067272</Code>
+        <Code>UT-00067302</Code>
+        <Code>UT-00067578</Code>
+        <Code>UT-00067596</Code>
+        <Code>UT-00067597</Code>
+        <Code>UT-00068501</Code>
+        <Code>UT-00068607</Code>
+        <Code>UT-00068611</Code>
+        <Code>UT-00069128</Code>
+        <Code>UT-00069129</Code>
+        <Code>UT-00069650</Code>
+        <Code>UT-00071058</Code>
+        <Code>UT-00071082</Code>
+        <Code>UT-00071083</Code>
+        <Code>UT-00078793</Code>
+        <Code>UT-00078794</Code>
+        <Code>UT-00079278</Code>
+        <Code>UT-00080302</Code>
+        <Code>UT-00091286</Code>
+        <Code>UT-00093161</Code>
+        <Code>UT-00093181</Code>
+        <Code>UT-00093196</Code>
+        <Code>UT-00093935</Code>
+        <Code>UT-00093958</Code>
+        <Code>UT-00099967</Code>
+        <Code>UT-00102409</Code>
+        <Code>UT-00102811</Code>
+        <Code>UT-00105130</Code>
+        <Code>UT-00105547</Code>
+        <Code>UT-00105584</Code>
+        <Code>UT-00106656</Code>
+        <Code>UT-00108418</Code>
+        <Code>UT-00108817</Code>
+        <Code>UT-00121363</Code>
+        <Code>UT-00123492</Code>
+        <Code>UT-00131101</Code>
+        <Code>UT-00131107</Code>
+        <Code>UT-00140137</Code>
+        <Code>UT-00172175</Code>
+        <Code>UT-00172177</Code>
+        <Code>UT-00172184</Code>
+        <Code>UT-00172188</Code>
+      </Codes>
+    </Shelf>
+    <Shelf id="П-6">
+      <Comment>Пд 10</Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="П-7">
+      <Comment>компрессор ямз</Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="П-8">
+      <Comment>нелеквид
+
+т-150
+
+т-4</Comment>
+      <Codes>
+        <Code name="" article="">UT-00010352</Code>
+      </Codes>
+    </Shelf>
+    <Shelf id="П-9">
+      <Comment>владыш
+ 
+Ямз
+
+д-245</Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="ПЗ-10">
+      <Comment></Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="ПЗ-11">
+      <Comment></Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="ПЗ-12">
+      <Comment></Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="ПЗ-13">
+      <Comment></Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="ПЗ-14">
+      <Comment></Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="ПЗ-3">
+      <Comment>Тормоза 1221
+Рк стартера</Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="ПЗ-4">
+      <Comment>Двигатель
+Сцеп мтз
+Двигатель</Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="ПЗ-5">
+      <Comment>двиг мтз
+Сист охлаж</Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="ПЗ-6">
+      <Comment>муфты разрыв
+
+Штуцера</Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="ПЗ-7">
+      <Comment>компрес ямз
+Рк компрес
+Прокл компрес</Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="ПЗ-8">
+      <Comment>вкладыш
+д-240
+д-245</Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="ПЗ-9">
+      <Comment>вкладыш
+
+
+Полук ямз
+
+
+Загл кв 
+ямз-240</Comment>
+      <Codes>
+        <Code>UT-00019091</Code>
+        <Code>UT-00028371</Code>
+      </Codes>
+    </Shelf>
+    <Shelf id="СЗ-1">
+      <Comment>Диски сцепления, корзины</Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="СЗ-10">
+      <Comment></Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="СЗ-11">
+      <Comment></Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="СЗ-12">
+      <Comment></Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="СЗ-13">
+      <Comment></Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="СЗ-14">
+      <Comment></Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="СЗ-15">
+      <Comment></Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="СЗ-16">
+      <Comment></Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="СЗ-17">
+      <Comment></Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="СЗ-2">
+      <Comment></Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="СЗ-3">
+      <Comment></Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="СЗ-4">
+      <Comment></Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="СЗ-5">
+      <Comment></Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="СЗ-6">
+      <Comment></Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="СЗ-7">
+      <Comment></Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="СЗ-8">
+      <Comment></Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="СЗ-9">
+      <Comment></Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="СП-1">
+      <Comment>паронит</Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="СП-10">
+      <Comment></Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="СП-11">
+      <Comment></Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="СП-12">
+      <Comment></Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="СП-13">
+      <Comment></Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="СП-14">
+      <Comment></Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="СП-15">
+      <Comment></Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="СП-2">
+      <Comment>глушители</Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="СП-3">
+      <Comment></Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="СП-4">
+      <Comment></Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="СП-5">
+      <Comment></Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="СП-6">
+      <Comment></Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="СП-7">
+      <Comment></Comment>
+      <Codes />
+    </Shelf>
+    <Shelf id="СП-8">
+      <Comment></Comment>
+      <Codes>
+        <Code name="Шланг для перекачки топл (груша) 1300мм" article="5320-3916010">UT-00003555</Code>
+      </Codes>
+    </Shelf>
+    <Shelf id="СП-9">
+      <Comment></Comment>
+      <Codes>
+        <Code name="Фильтр топл Д-243,245(Г-3307,3308,3310,ЗИЛ-Б,ПАЗ) Дифа" article="Т 6101/1 020-1117010">UT-00028371</Code>
+        <Code name="Фильтр топл Д-243,245(Г-3307,3308,3310,ЗИЛ-Б,ПАЗ) /УКХ ММЗ/" article="245-1117030">UT-00137153</Code>
+        <Code name="Фильтр топл Д-243,245(Г-3307,3308,3310,Зил-Б,ПАЗ) Ливны" article="020-1117010  Ливны">UT-00019091</Code>
+        <Code name="" article="">UT-00006584</Code>
+        <Code name="Фильтр топл Д-65,243,245(МТЗ,ЮМЗ,ЗИЛ-Б,МАЗ-4370)(сетка) Дифа" article="Т 6302 М 75А-1117040А">UT-00027678</Code>
+        <Code name="Фильтр топл Д-243,245,260 (МТЗ,ЮМЗ,ЗИЛ-Б,МАЗ-4370)(бум) /УКХ ММЗ/" article="240-1117030">UT-00137161</Code>
+      </Codes>
+    </Shelf>
+  </Shelves>
+</Store>
